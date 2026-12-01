@@ -6,7 +6,7 @@
       {
         "id": "30698dc7b05cd1e9",
         "type": "tabs",
-        "dimension": 77.28102189781022,
+        "dimension": 50,
         "children": [
           {
             "id": "351c60729c7efe9c",
@@ -70,12 +70,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fall 2026/Game Sound Tutorial 9.md",
+                "file": "Fall 2026/Game Sound Tutorial 10.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Game Sound Tutorial 9"
+              "title": "Game Sound Tutorial 10"
             }
           },
           {
@@ -124,12 +124,12 @@
         "currentTab": 4
       },
       {
-        "id": "7477b08c65b281d1",
+        "id": "58250ffbe260a8a1",
         "type": "tabs",
-        "dimension": 22.71897810218978,
+        "dimension": 50,
         "children": [
           {
-            "id": "727c91b2079c9e2d",
+            "id": "95d817f8bd241521",
             "type": "leaf",
             "state": {
               "type": "reveal-preview-view",
@@ -288,16 +288,22 @@
   },
   "active": "a6d899ba26702216",
   "lastOpenFiles": [
+    "Fall 2026/Game Sound Tutorial 9.md",
+    "Fall 2026/Game Sound Tutorial 10.md",
+    "Fall 2026/Game Sound Tutorial 8.md",
+    "Fall 2026/Game Sound Tutorial 5.md",
+    "Fall 2026/Game Sound Tutorial 4.md",
+    "Fall 2026/Game Sound Tutorial 3.md",
+    "Fall 2026/Game Sound Tutorial 2.md",
+    "Fall 2026/Game Sound Tutorial 1.md",
+    "Fall 2025/Game Sound Week 10/Game Sound T8.md",
+    "Fall 2025/Game Sound Week 11/Game Sound T9.md",
     "Pasted image 20261117140750.png",
     "Pasted image 20261117133733.png",
     "Pasted image 20261117133424.png",
     "Pasted image 20261117133304.png",
     "Pasted image 20261117133214.png",
-    "Fall 2026/Game Sound Tutorial 8.md",
-    "Fall 2026/Game Sound Tutorial 9.md",
     "Pasted image 20261117130708.png",
-    "Fall 2025/Game Sound Week 11/Game Sound T9.md",
-    "Fall 2026/Game Sound Tutorial 5.md",
     "Fall 2026/Game Sound Tutorial 7.md",
     "Fall 2026/Game Engines Tutorial 8.md",
     "Pasted image 20261116141229.png",
@@ -314,16 +320,10 @@
     "Fall 2026/Game Engines Tutorial 4.md",
     "Fall 2026/Game Engines Tutorial 5.md",
     "Fall 2026/Game Engines Tutorial 6.md",
-    "Fall 2026/Game Sound Tutorial 1.md",
     "Fall 2026/Intro CG Tutorial 7.md",
-    "Pasted image 20261116124230.png",
     "Fall 2026/Intro CG Tutorial 6.md",
     "Winter 2026/Intermediate Computer Graphics/Intermediate CG Week 3.md",
     "Fall 2026/Game Engines Tutorial 1.md",
-    "Fall 2025/Game Engines Week 5/Game Engine Design T5.md",
-    "Fall 2026/AI Questions for Class.md",
-    "Fall 2026/Game Engines Tutorial 2.md",
-    "Winter 2026/Intermediate Computer Graphics/Intermediate CG Week 6.md",
     "Winter 2026/Untitled.base",
     "Winter 2026/Untitled.canvas",
     "Untitled.canvas",
